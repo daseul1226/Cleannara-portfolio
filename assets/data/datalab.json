@@ -1,9 +1,9 @@
 {
   "source": "naver-datalab",
-  "generatedAt": "2026-12-14T09:56:04Z",
+  "generatedAt": "2026-12-15T15:58:28Z",
   "dateRange": {
-    "startDate": "2025-12-14",
-    "endDate": "2026-12-14",
+    "startDate": "2025-12-15",
+    "endDate": "2026-12-15",
     "timeUnit": "month"
   },
   "brands": [
@@ -26,10 +26,10 @@
             "크리넥스 휴지",
             "크리넥스 두루마리휴지"
           ],
-          "last3Avg": 56.38,
+          "last3Avg": 57.08,
           "prev3Avg": 62.11,
-          "momentum": -9.23,
-          "score": 41.83
+          "momentum": -8.1,
+          "score": 42.25
         },
         {
           "brand": "커클랜드",
@@ -39,10 +39,10 @@
             "코스트코 화장지",
             "커클랜드 두루마리휴지"
           ],
-          "last3Avg": 35.96,
+          "last3Avg": 36.49,
           "prev3Avg": 41.14,
-          "momentum": -12.59,
-          "score": 29.58
+          "momentum": -11.3,
+          "score": 29.89
         },
         {
           "brand": "깨끗한나라",
@@ -51,10 +51,10 @@
             "깨끗한나라 휴지",
             "깨끗한나라 두루마리휴지"
           ],
-          "last3Avg": 29.82,
+          "last3Avg": 30.15,
           "prev3Avg": 28.34,
-          "momentum": 5.22,
-          "score": 27.2
+          "momentum": 6.39,
+          "score": 27.69
         },
         {
           "brand": "잘풀리는집",
@@ -63,10 +63,10 @@
             "잘풀리는집 휴지",
             "잘풀리는집 두루마리휴지"
           ],
-          "last3Avg": 3.71,
+          "last3Avg": 3.76,
           "prev3Avg": 3.28,
-          "momentum": 13.11,
-          "score": 13.5
+          "momentum": 14.63,
+          "score": 13.91
         }
       ]
     },
@@ -82,10 +82,10 @@
             "깨끗한나라 물티슈",
             "깨끗한나라 아기물티슈"
           ],
-          "last3Avg": 50.82,
+          "last3Avg": 51.06,
           "prev3Avg": 31.38,
-          "momentum": 61.95,
-          "score": 45.98
+          "momentum": 62.72,
+          "score": 46.32
         },
         {
           "brand": "크리넥스",
@@ -93,10 +93,10 @@
             "크리넥스 물티슈",
             "크리넥스 아기물티슈"
           ],
-          "last3Avg": 16.37,
+          "last3Avg": 16.64,
           "prev3Avg": 24.77,
-          "momentum": -33.91,
-          "score": 9.82
+          "momentum": -32.82,
+          "score": 9.98
         },
         {
           "brand": "커클랜드",
@@ -104,10 +104,10 @@
             "커클랜드 물티슈",
             "커클랜드 아기물티슈"
           ],
-          "last3Avg": 2.11,
+          "last3Avg": 2.14,
           "prev3Avg": 1.95,
-          "momentum": 8.21,
-          "score": 3.32
+          "momentum": 9.74,
+          "score": 3.72
         },
         {
           "brand": "잘풀리는집",
@@ -115,10 +115,10 @@
             "잘풀리는집 물티슈",
             "잘풀리는집 아기물티슈"
           ],
-          "last3Avg": 0.54,
+          "last3Avg": 0.57,
           "prev3Avg": 0.87,
-          "momentum": -33.0,
-          "score": 0.32
+          "momentum": -30.0,
+          "score": 0.34
         }
       ]
     },
@@ -134,10 +134,10 @@
             "깨끗한나라 키친타월",
             "깨끗한나라 키친타올"
           ],
-          "last3Avg": 36.28,
+          "last3Avg": 36.39,
           "prev3Avg": 16.48,
-          "momentum": 120.15,
-          "score": 57.81
+          "momentum": 120.81,
+          "score": 58.04
         },
         {
           "brand": "커클랜드",
@@ -146,10 +146,10 @@
             "코스트코 키친타월",
             "커클랜드 키친타올"
           ],
-          "last3Avg": 64.47,
+          "last3Avg": 65.61,
           "prev3Avg": 85.6,
-          "momentum": -24.68,
-          "score": 44.68
+          "momentum": -23.35,
+          "score": 45.37
         },
         {
           "brand": "크리넥스",
@@ -157,10 +157,10 @@
             "크리넥스 키친타월",
             "크리넥스 키친타올"
           ],
-          "last3Avg": 32.2,
+          "last3Avg": 32.6,
           "prev3Avg": 44.75,
-          "momentum": -28.04,
-          "score": 25.32
+          "momentum": -27.15,
+          "score": 25.56
         },
         {
           "brand": "잘풀리는집",
@@ -168,10 +168,10 @@
             "잘풀리는집 키친타월",
             "잘풀리는집 키친타올"
           ],
-          "last3Avg": 5.53,
+          "last3Avg": 5.63,
           "prev3Avg": 8.37,
-          "momentum": -33.93,
-          "score": 9.32
+          "momentum": -32.74,
+          "score": 9.38
         }
       ]
     },
@@ -187,10 +187,10 @@
             "크리넥스 미용티슈",
             "크리넥스 각티슈"
           ],
-          "last3Avg": 63.17,
+          "last3Avg": 64.14,
           "prev3Avg": 76.68,
-          "momentum": -17.62,
-          "score": 44.9
+          "momentum": -16.35,
+          "score": 45.48
         },
         {
           "brand": "잘풀리는집",
@@ -198,10 +198,10 @@
             "잘풀리는집 미용티슈",
             "잘풀리는집 각티슈"
           ],
-          "last3Avg": 8.55,
+          "last3Avg": 8.68,
           "prev3Avg": 8.47,
-          "momentum": 0.94,
-          "score": 12.37
+          "momentum": 2.48,
+          "score": 12.83
         },
         {
           "brand": "깨끗한나라",
